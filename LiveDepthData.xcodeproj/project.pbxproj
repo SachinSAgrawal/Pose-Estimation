@@ -21,6 +21,7 @@
 		031DBC8B2C98601E006A1A36 /* RenderObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RenderObjects.swift; sourceTree = "<group>"; };
 		039A13632CB4396100585BBC /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
 		039A13642CB4396100585BBC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		039A13652CB4819300585BBC /* screenshot.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = screenshot.png; sourceTree = "<group>"; };
 		03A294582C2C4DD900B28973 /* Pose Estimation.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pose Estimation.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		03A2945B2C2C4DD900B28973 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		03A2945D2C2C4DD900B28973 /* art.scnassets */ = {isa = PBXFileReference; lastKnownFileType = wrapper.scnassets; path = art.scnassets; sourceTree = "<group>"; };
@@ -46,6 +47,7 @@
 			children = (
 				039A13632CB4396100585BBC /* LICENSE.txt */,
 				039A13642CB4396100585BBC /* README.md */,
+				039A13652CB4819300585BBC /* screenshot.png */,
 				03A2945A2C2C4DD900B28973 /* LiveDepthData */,
 				03A294592C2C4DD900B28973 /* Products */,
 			);
