@@ -455,7 +455,6 @@ class ViewController: UIViewController, ARSessionDelegate, ARSCNViewDelegate {
                     majorAxisNode?.look(at: SCNVector3(averageWorldPoint + majorAxis), up: SCNVector3(0, 1, 0), localFront: SCNVector3(0, 0, 1))
                     rotY = majorAxisNode?.eulerAngles.y ?? 0
                     rotY -= .pi / 2
-                    rotationNode?.eulerAngles.y = rotY
                 }
             }
             
@@ -480,6 +479,9 @@ class ViewController: UIViewController, ARSessionDelegate, ARSCNViewDelegate {
             // Calculate running average of rotY
             let averageRotY = rotYBuffer.reduce(0, +) / Float(rotYBuffer.count)
             
+            // Update the rotation node's euler angle with the average
+            rotationNode?.eulerAngles.y = averageRotY
+            
             // Update the on screen text
             infoLabel.text = """
             Depth:
@@ -498,7 +500,7 @@ class ViewController: UIViewController, ARSessionDelegate, ARSCNViewDelegate {
             \(threshold)
             
             Rotation:
-            \(String(format: "%.1f", averageRotY * 180 / .pi))
+            \(String(format: "%.1f", averageRotY * 180 / .pi))˚
             """
         }
     }
